@@ -3619,6 +3619,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8
 甘肃卫视,https://t.freetv.fun/live/gan-su-wei-shi-3.m3u8
 甘肃卫视,https://t.freetv.fun/live/gan-su-wei-shi-2.php
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8
+甘肃卫视,http://go.kdsvip.top/ysp/gsws
 广西卫视,kdsvod://http://v.91kds.com/b7/hbgd.m3u8?id=gxwshd&pwd=jsdecode
 广西卫视,kdsvod://http://v.91kds.com/b7/jsbtv2.m3u8?id=gxwshd&pwd=jsdecode
 广西卫视,rtsp://122.191.50.135/PLTV/88888888/224/3221225625/10000100000000060000000000007677_0.smil?icpid=SSPID&accounttype=1&limitflux=-1&limitdur=-1&accountinfo=kvRdRtVqokVkeXk3U8psVAsuTY+OgflQt4BiPWWLXbQ0ybcLSP/natFUZeRalHAgMhvmI/+aUOyzA9F/Z2JAiMB2HEYus4VibWE88qwjH9Cf/PCITiD2Rew7Db5iXv2DEiCih5KKI5E2hFChRPGsuokFTbj4rCw14DRUTelHCiM=:20220106103026,1
@@ -3690,6 +3691,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8
 贵州卫视,http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001184/index.m3u8
 贵州卫视,https://t.freetv.fun/live/gui-zhou-wei-shi-5.m3u8
 贵州卫视,https://gd202.tv1288.xyz/tsfile/live/1023_1.m3u8
+贵州卫视,http://go.kdsvip.top/ysp/gzws
 海南卫视,kdsvod://http://v.91kds.com/b7/hbgd.m3u8?id=lywshd&pwd=jsdecode
 海南卫视,kdsvod://http://v.91kds.com/b7/hitv.m3u8?id=lyws&pwd=jsdecode
 海南卫视,kdsvod://migu://947472502
@@ -5269,6 +5271,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8
 新疆卫视,http://ott.mobaibox.com/PLTV/3/224/3221228290/index.m3u8
 新疆卫视,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226700/1.m3u8
 新疆卫视,http://k.061899.xyz/k.php?id=xjws
+新疆卫视,http://go.kdsvip.top/ysp/xjws
 云南卫视,kdsvod://http://v.91kds.com/b7/hbgd.m3u8?id=ynws&pwd=jsdecode
 云南卫视,kdsvod://http://v.91kds.com/b7/yntv.m3u8?id=ynws&pwd=jsdecode@@Referer=https://www.yntv.cn/@@
 云南卫视,kdsvod://http://v.91kds.com/b7/jsbtv2.m3u8?id=ynwshd&pwd=jsdecode
@@ -5301,6 +5304,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8
 云南卫视,http://k.061899.xyz/k.php?id=ynws
 云南卫视,https://t.freetv.fun/live/yun-nan-wei-shi-2.m3u8
 云南卫视,https://t.freetv.fun/live/yun-nan-wei-shi-3.m3u8
+云南卫视,http://go.kdsvip.top/ysp/wnws
 
 湖北频道,#genre#
 湖北综合,kdsvod://http://v.91kds.com/b7/hbgd.m3u8?id=hbzh&pwd=jsdecode
@@ -9638,6 +9642,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8
 新疆卫视,http://ott.mobaibox.com/PLTV/3/224/3221228290/index.m3u8
 新疆卫视,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226700/1.m3u8
 新疆卫视,http://k.061899.xyz/k.php?id=xjws
+新疆卫视,http://go.kdsvip.top/ysp/xjws
 
 山东频道,#genre#
 山东少儿,kdsvod://sdtv1://24605
