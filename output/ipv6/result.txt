@@ -5202,6 +5202,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8
 三沙卫视,http://fn.gcl.de5.net:5908/gsh950428/961023778
 三沙卫视,http://go.kdsvip.top/ysp/ssws
 三沙卫视,https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
+三沙卫视,http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
 天津卫视,kdsvod://http://v.91kds.com/b7/hbgd.m3u8?id=tjwshd&pwd=jsdecode
 天津卫视,kdsvod://http://v.91kds.com/b7/jsbtv2.m3u8?id=tjwshd&pwd=jsdecode
 天津卫视,rtsp://122.191.50.135/PLTV/88888888/224/3221225693/10000100000000060000000000404013_0.smil?icpid=SSPID&accounttype=1&limitflux=-1&limitdur=-1&accountinfo=kvRdRtVqokVkeXk3U8psVAsuTY+OgflQt4BiPWWLXbQ0ybcLSP/natFUZeRalHAgMhvmI/+aUOyzA9F/Z2JAiMB2HEYus4VibWE88qwjH9Cf/PCITiD2Rew7Db5iXv2D94kT6DLXMax3ayXlTP2KgokFTbj4rCw14DRUTelHCiM=:20220106103026,1
@@ -6272,6 +6273,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8
 浙江新闻,https://t.freetv.fun/live/zhe-jiang-xin-wen-8.m3u8
 浙江新闻,https://t.freetv.fun/live/zhe-jiang-xin-wen-9.m3u8
 浙江新闻,https://ali-xwl.cztv.com/live/channel071080Pnew.m3u8
+浙江新闻,https://ali-xwl.cztv.com/live/channel07720Pnew.m3u8
 浙江少儿,kdsvod://http://v.91kds.com/b7/zjtv1.m3u8?id=zjtv8&pwd=jsdecode
 浙江少儿,kdsvod://http://v.91kds.com/b7/zjtv.m3u8?id=zjtv8&pwd=jsdecode
 浙江少儿,kdsvod://http://v.91kds.com/b7/zjtv2.m3u8?id=zjtv8&pwd=jsdecode
@@ -6282,6 +6284,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8
 浙江少儿,http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8
 浙江少儿,https://stream1.freetv.fun/zhe-jiang-shao-er-8.m3u8
 浙江少儿,https://stream1.freetv.fun/zhe-jiang-shao-er-9.ctv
+浙江少儿,http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8
 杭州综合,kdsvod://http://v.91kds.com/b7/zjhztv.m3u8?id=zjhztv1&pwd=jsdecode
 杭州综合,https://l.cztvcloud.com/channels/lantian/sxchannel01/1080p.m3u8
 杭州综合,http://goo.bkpcp.top/mg/hzzh
@@ -8397,6 +8400,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8
 湖南都市,http://php.jdshipin.com:8880/iptv.php?id=hnds
 湖南都市,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NjYzNjEyJnV1aWQ9MTk1ZThiYWVhMGQxNDE5ZGJhOWJkOWNhMWJhMzVmYWEmcz0zYzEwZDhkOTdiZTI5MDcxMGJkZTQ5YzU4NDkyYTMzYSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
 湖南都市,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NzQ2NDEzJnV1aWQ9MzkyZDllYjBhNzVkNDExYzhiOTJlMDA0NjZjNmMxOTMmcz05NjllNjBkMWVkOGQ1Njc5YTEyMTg2NTEwNGExMWRkNSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
+湖南都市,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3OTEyMDEyJnV1aWQ9MDIwNWZjZTI2MTBkNDkxM2I0MGZmYjNmMWE4Y2YwNDgmcz04ZWIzYmRlNTY1YjliNjI3MTgyZjY2MzE4MDFiN2ZmYiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
 湖南经视,kdsvod://http://v.91kds.com/b7/jsbtv2.m3u8?id=hnjs&pwd=jsdecode
 湖南经视,kdsvod://http://v.91kds.com/b7/jsbtv1.m3u8?id=hnjs&pwd=jsdecode
 湖南经视,kdsvod://http://v.91kds.com/b7/hntv.m3u8?id=hnjs&pwd=jsdecode
@@ -8414,6 +8418,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8
 湖南经视,http://pili-live-snapshot.tv.hntvcloud.com/mg-tv/channel-2.m3u8
 湖南经视,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NjYzNjI5JnV1aWQ9YTA3ZDRhM2NkY2ViNDQwYTg3MDc3NWMzYzY3OGJlNzQmcz1mNWQzMGI1OTNlYmM3Mzg5ZmJkMDgxMGY5YjczNTYxNyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
 湖南经视,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3ODMyODI5JnV1aWQ9N2Q2MzQ4OGRlOGQ4NDg5ZjkxNTljNzExNzAzNDEzZTQmcz0wNTQxNTc0M2NmNzAyN2Q4YTI5NGRiZWZkOTY3MDViMCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
+湖南经视,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3OTEyMDI4JnV1aWQ9NmI4MDY0ZjQ0MTY3NDc1Zjg2NTJiZGYzZTY3ZmUwYTQmcz02MzI0MzNkOTlkOWY0YzExZDYyZjQ1MmIzZjBiNWRkNiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
 湖南电视剧,kdsvod://http://v.91kds.com/b7/jsbtv2.m3u8?id=hndsj&pwd=jsdecode
 湖南电视剧,kdsvod://http://v.91kds.com/b7/jsbtv1.m3u8?id=hndsj&pwd=jsdecode
 湖南电视剧,kdsvod://http://v.91kds.com/b7/hntv.m3u8?id=hndsj&pwd=jsdecode
@@ -8433,6 +8438,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8
 湖南电视剧,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5NzU3NzI2MSZ1dWlkPTI3ZTE4NzUxMWJmNjRlNmM5NmVmYTNhNDlkZTU1NDY4JnM9ODVhODcxZmY1OTc3YWM1MzM0MjM2NGE3Njk0OGM5NTImdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA
 湖南电视剧,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5Nzc0NjQ2MiZ1dWlkPTA1ZWQ1ODRhMTM2MDRhZDBhNDA3ZDk2Nzk5NWUxMWJlJnM9YjdhNzc1YjNlZTMzOGM5YzFmYTQ0MWQ1MDA1NmNhYjkmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA
 湖南电视剧,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5NzgzMjg2MiZ1dWlkPTQwY2JlZTVkYmJiNDRhMWJhZjYzMTJhZmMxYmViN2E5JnM9NDNlYTIwNDBiMTUyYWVkZjc5OWNkYjhkOWJkM2QyMjAmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA
+湖南电视剧,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5NzkxMjA2MCZ1dWlkPWY2MTQwZDFlZTQyODQ3ZmI4ZDEwZjM2YzAzZWFhY2JmJnM9YzI1M2Y0ZWVjZmNjZmE2ZGUwNDgyODNhNDlkYThmMDYmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA
 湖南电影,kdsvod://http://v.91kds.com/b7/jsbtv2.m3u8?id=hndy&pwd=jsdecode
 湖南电影,kdsvod://http://v.91kds.com/b7/jsbtv1.m3u8?id=hndy&pwd=jsdecode
 湖南电影,kdsvod://http://v.91kds.com/b7/hntv.m3u8?id=hndy&pwd=jsdecode
@@ -8467,6 +8473,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8
 湖南娱乐,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NjYzNjIxJnV1aWQ9YTVjMjdiNjUyY2Y0NGJiM2FkZWM5M2M4OTNkNGM0ZGQmcz0wYWYzNjkyZGE0YjBhNmZjN2IwZmRkOTJhOWQxNjlhZiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
 湖南娱乐,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NzQ2NDIxJnV1aWQ9NGEyNDI4MDBkNTY4NGUyOTlkODY4MGIxZDM2ZWI0ZjAmcz02YzIwNWUxMzUwZjU5NWIwMTI1OGI3ZWEzOTE2MzFlMSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
 湖南娱乐,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3ODMyODIxJnV1aWQ9Mjc4ZWZlMWU3ZTUwNDU2YjljMWViNmVkNjM1MDRhNDgmcz04MjY4Yzk1OWZlNDE2N2ExMGQ2MjE0NTEwZjE4OTYwNCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
+湖南娱乐,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3OTEyMDIwJnV1aWQ9YTBhYTdiYjVlOWRjNGJjYjg0NjZiMjQzYjYxOTRkNTQmcz02ZjliMDNiZGI1ZDZjOTFmOWE0ZDdjNWZhMWQzOTE4ZSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
 湖南国际,kdsvod://http://v.91kds.com/b7/jsbtv2.m3u8?id=hngj&pwd=jsdecode
 湖南国际,kdsvod://http://v.91kds.com/b7/jsbtv1.m3u8?id=hngj&pwd=jsdecode
 湖南国际,kdsvod://http://v.91kds.com/b7/hntv.m3u8?id=hngj&pwd=jsdecode
@@ -8481,6 +8488,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8
 湖南国际,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NjYzNjUzJnV1aWQ9ZmJhZDIxNTA5YmY4NDUxOTgzMjliMjdjMzYxOTE4MmMmcz0xMTM3NjAzZDlhYTI0OGM3ZGUxOGJlMzI0ZTJmMzk2OSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
 湖南国际,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NzQ2NDU0JnV1aWQ9NGU2MTdjYzA0NzlkNGM3Yjg5YmRhODBiNjE3MTA2ZTkmcz02YTU5ZDY3ZTIyODgxMGZjMTIxN2E2MjdiNzUyMzZiOSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
 湖南国际,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3ODMyODU0JnV1aWQ9NDQ0YWQxZjc0NjkzNDZmODg0NmZlZGU4YmYxOTMxMjYmcz03Y2U5OTM3NmU2MzViMzM0N2FiNDg2NmVjMTE1ZGVmMiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
+湖南国际,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3OTEyMDUyJnV1aWQ9NGViMzlkYTI3YTFkNGY4ZTg2ZGMxNmU1MjU2NTNhZWEmcz02NjRlYjdlMDk2YmFkZjdmZTYzZmZhY2M1M2NkZTVkNSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
 湖南公共,https://stream1.freetv.fun/hu-nan-gong-gong-7.m3u8
 湖南公共,https://stream1.freetv.fun/hu-nan-gong-gong-5.ctv
 湖南公共,https://stream1.freetv.fun/hu-nan-gong-gong-2.ctv
@@ -8508,6 +8516,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8
 金鹰纪实,https://t.freetv.fun/live/jin-ying-ji-shi-5.m3u8
 长沙新闻综合,http://ls.qingting.fm/live/4877.m3u8
 长沙新闻,http://ls.qingting.fm/live/4877.m3u8
+长沙新闻,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3OTEyMDY4JnV1aWQ9NzE2MmM5ZWM4MzUxNGE0NDlhMDE3MGU3MjkwYWM2MzImcz05OTliZjQ0MGNmNDAyZWU3ODRkODlhNWI4ZDdkMDFiNCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
 衡阳新闻综合,kdsvod://http://v.91kds.com/b7/hnhytv.m3u8?id=hnhytv1&pwd=jsdecode
 茶陵新闻综合,https://liveplay-xupu.rednet.cn/live/chaling-telev.m3u8@@Referer=https://wap.xpnews.net/@@
 益阳新闻综合,kdsvod://http://v.91kds.com/b7/hnyitv.m3u8?id=hnyitv1&pwd=jsdecode@@Referer=http://www.yyrtv.com/@User-Agent=Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/99.0.4844.84Safari/537.36HBPC/12.1.3.306@@
@@ -10155,6 +10164,7 @@ CETV-4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8
 哈尔滨新闻综合,rtmp://masterpull.hljtv.com/live/sPvVy8Ju
 哈尔滨新闻综合,http://php.jdshipin.com/TVOD/hljyd.php?id=3221226434
 哈尔滨新闻综合,https://stream1.freetv.fun/ha-er-bin-xin-wen-zong-he-4.m3u8
+哈尔滨影视,http://stream.hrbtv.net/yspd/sd/live.m3u8
 哈尔滨影视,kdsvod://sobey://http://streamings.hrbtv.net/live/4f28da88b8984bcbbced624179617f2c?fmt=h264_400k_flv
 哈尔滨生活,kdsvod://sobey://http://streamings.hrbtv.net/live/09e35fcca53542bfa24a6b34e0fc2ff8?fmt=h264_400k_flv
 大庆新闻综合,https://rmplive.hljtv.com/live/daqing.m3u8
@@ -11182,6 +11192,7 @@ NewTV动作电影,http://ott.mobaibox.com/PLTV/4/224/3221227606/index.m3u8
 纬来电影,https://t.freetv.fun/live/wei-lai-dian-ying-3.php
 纬来电影,https://smt.1678520.xyz/163189/wldy
 纬来电影,https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
+纬来电影,http://ktpremium.world:2095/live/80996723/20332/515159.ts
 靖天映画,https://hls-gateway.vpstv.net/streams/476302.m3u8
 靖天映画,http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv055
 靖天映画,https://4gtv.dxjc.pp.ua/li-4gtv-4gtv055/index.m3u8
@@ -12220,6 +12231,7 @@ CN卡通,https://stream1.freetv.fun/cnqia-tong-3.ctv
 浙江少儿,http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8
 浙江少儿,https://stream1.freetv.fun/zhe-jiang-shao-er-8.m3u8
 浙江少儿,https://stream1.freetv.fun/zhe-jiang-shao-er-9.ctv
+浙江少儿,http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8
 河北少儿科教,kdsvod://http://v.91kds.com/b7/hetv.m3u8?id=hese&pwd=jsdecode
 河北少儿科教,https://stream1.freetv.fun/he-bei-shao-er-ke-jiao-7.ctv
 河北少儿科教,https://stream1.freetv.fun/he-bei-shao-er-ke-jiao-10.ctv
